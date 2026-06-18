@@ -1,0 +1,30 @@
+# Local cleanup / migration scripts
+cleanup_*.ps1
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local data and generated outputs
+data/raw/
+data/processed/
+data/outputs/
+data/research_db/
+*.sqlite
+*.sqlite3
+*.db
+
+# App/runtime artifacts
+.streamlit/secrets.toml
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
